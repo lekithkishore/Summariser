@@ -40,7 +40,7 @@
       try {
         setOutput('Generating summary…');
 
-        const response = await fetch('https://summarizer-cqm5.onrender.com/summarize', {
+        const response = await fetch('https://summariser-1-xcgi.onrender.com/summarize', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json'
